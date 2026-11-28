@@ -59,10 +59,11 @@ class CommitteeIntegrity(unittest.TestCase):
         """Guarantee: manually verified committee appointment starts are retained.
 
         Data: known-committee-membership-starts.csv lists the person, committee,
-        role and election-backed start for manually reconciled appointments.
-        Each fixture row cites its election; book references supply historical
-        context where available. End dates retain their supplied precision and
-        are outside this guarantee. CSVW checks overlapping records separately.
+        role and source-verified start for manually reconciled appointments.
+        Sources cite constitutive elections or official committee reports that
+        explicitly date an appointment. Book references supply historical context
+        where available. End dates retain their supplied precision and are
+        outside this guarantee. CSVW checks overlapping records separately.
         """
         references = pl.read_csv(
             "test/data/known-committee-membership-starts.csv", infer_schema=False
@@ -84,9 +85,10 @@ class CommitteeIntegrity(unittest.TestCase):
 
         Data: known-committee-membership-ends.csv identifies a membership by
         person, committee, role and start, with its reviewed end and source.
-        Berit Lofstedt's existing 17 April 1996 end is retained when combining
-        ordinary-member rows: the 18 April record accepts her resignation and
-        elects her substitute. Chair service can overlap ordinary membership.
+        Sources fix an explicit appointment period or record a resignation,
+        replacement's departure, or role change. Existing last-service dates are
+        retained where the next day's departure is recorded. Leave alone does
+        not end an appointment; chair service can overlap ordinary membership.
         CSVW checks interval consistency separately.
         """
         references = pl.read_csv(
