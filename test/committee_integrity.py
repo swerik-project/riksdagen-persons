@@ -55,6 +55,30 @@ class CommitteeIntegrity(unittest.TestCase):
             committees, on="committee_id", how="left"
         )
 
+    def test_manually_verified_membership_starts_are_preserved(self):
+        """Guarantee: manually verified committee appointment starts are retained.
+
+        Data: known-committee-membership-starts.csv lists the person, committee,
+        role and election-backed start for appointments reconciled with the
+        Enkammarriksdagen biographies. Each fixture row cites its election and
+        book entry. End dates retain their supplied precision and are outside
+        this guarantee. CSVW checks overlapping records separately.
+        """
+        references = pl.read_csv(
+            "test/data/known-committee-membership-starts.csv", infer_schema=False
+        )
+        memberships = pl.read_csv(DATA_DIR / "committee_membership.csv", infer_schema=False)
+        keys = ["person_id", "committee_id", "committee_role_id", "start"]
+        missing = references.join(memberships.select(keys), on=keys, how="anti").sort(keys)
+        for row in missing.iter_rows(named=True):
+            LOGGER.error("Missing manually verified committee appointment start: %s", row)
+        LOGGER.info("Checked %s referenced appointment starts; %s missing", references.height, missing.height)
+        self.assertEqual(
+            0, missing.height,
+            f"{missing.height} manually verified committee appointment starts are missing; "
+            "source references and details logged with trainerlog",
+        )
+
     def test_committee_dates_are_possible_calendar_dates(self):
         """Guarantee: every supplied committee date denotes a real calendar date.
 

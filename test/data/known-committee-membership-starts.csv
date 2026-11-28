@@ -1,0 +1,104 @@
+person_id,committee_id,committee_role_id,start,name,book_reference,election_source_url
+i-3Qz6CXUz6kGGCR1aT9MZrB,i-3rdmj6fAheVf83bvSTXSg3,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Ingrid Andersson,AskerNorberg1996v1:216,https://data.riksdagen.se/dokument/G6098
+i-3kAjBmVsLrV8XDTkSBhmB8,i-DtQppLb6kHuVMpyny7na7b,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Maj-Lis Lööw,AskerNorberg1996v1:257,https://data.riksdagen.se/dokument/G6098
+i-3sd3coveTcEfybUorJpXWf,i-DtQppLb6kHuVMpyny7na7b,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Åke Gustavsson,AskerNorberg1996v1:321,https://data.riksdagen.se/dokument/G6098
+i-4i5vpDVzDizjgGeYkeoK2E,i-HjaWxnUoeSJuD8mRt1tgZq,i-R5CtNoXJDbkr6utXtUU8GT,1979-10-09,Bo Lundgren,AskerNorberg1996v1:438,https://data.riksdagen.se/dokument/G3097
+i-4qJ1WSYreoe9MGDFPCwZKy,i-8VfPu3CK6jcVvkrLU19DWY,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Margareta Winberg,NorbergAsker1996v2:432,https://data.riksdagen.se/dokument/G6098
+i-4zgkigyuo3a2meU92gcyAk,i-DaqUKTc3mKCyqY6iZTWLeq,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Anita Johansson,AskerNorberg1996v1:159,https://data.riksdagen.se/dokument/G3097
+i-4zgkigyuo3a2meU92gcyAk,i-HjaWxnUoeSJuD8mRt1tgZq,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Anita Johansson,AskerNorberg1996v1:159,https://data.riksdagen.se/dokument/G3097
+i-4zgkigyuo3a2meU92gcyAk,i-HjaWxnUoeSJuD8mRt1tgZq,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Anita Johansson,AskerNorberg1996v1:159,https://data.riksdagen.se/dokument/G6098
+i-5BA98ZchZEfNAH2JER4cKK,i-EwnBgLiMakNVPaseHEsxvz,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Bengt Kronblad,AskerNorberg1996v1:375,https://data.riksdagen.se/dokument/G6098
+i-5q7m7rZyufN9RHaGjB6GHh,i-Aq9p6NWepsUH6zBUZvnASV,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Björn Samuelson,NorbergAsker1996v2:256,https://data.riksdagen.se/dokument/G6098
+i-5sxzSZSUx9KLqvREcwz58f,i-8VfPu3CK6jcVvkrLU19DWY,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Gullan Lindblad,NorbergAsker1996v2:250,https://data.riksdagen.se/dokument/G6098
+i-5sxzSZSUx9KLqvREcwz58f,i-VaESSVvWwTht6b4RXARRd9,i-R5CtNoXJDbkr6utXtUU8GT,1979-10-09,Gullan Lindblad,NorbergAsker1996v2:250,https://data.riksdagen.se/dokument/G3097
+i-5sxzSZSUx9KLqvREcwz58f,i-VaESSVvWwTht6b4RXARRd9,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Gullan Lindblad,NorbergAsker1996v2:250,https://data.riksdagen.se/dokument/G6098
+i-6QRx949PBJjaHhLd5Kfks8,i-8VfPu3CK6jcVvkrLU19DWY,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Anita Persson,AskerNorberg1996v1:258,https://data.riksdagen.se/dokument/G3097
+i-6qjD2tsSCtsrmXQjy7mtCJ,i-6qRMZq1CACRDE4Hr5KDQv1,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Lars-Erik Lövdén,AskerNorberg1996v1:472,https://data.riksdagen.se/dokument/G6098
+i-6qjD2tsSCtsrmXQjy7mtCJ,i-VaESSVvWwTht6b4RXARRd9,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Lars-Erik Lövdén,AskerNorberg1996v1:472,https://data.riksdagen.se/dokument/G6098
+i-7Uv5b4af4nUb3NuFk7J8yJ,i-HjaWxnUoeSJuD8mRt1tgZq,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Catarina Rönnung,AskerNorberg1996v1:332,https://data.riksdagen.se/dokument/G3097
+i-7Uv5b4af4nUb3NuFk7J8yJ,i-HjaWxnUoeSJuD8mRt1tgZq,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Catarina Rönnung,AskerNorberg1996v1:332,https://data.riksdagen.se/dokument/G6098
+i-7Uv5b4af4nUb3NuFk7J8yJ,i-JpFzihihRcLyd2VqEssAGF,i-R5CtNoXJDbkr6utXtUU8GT,1979-10-09,Catarina Rönnung,AskerNorberg1996v1:333,https://data.riksdagen.se/dokument/G3097
+i-7Uv5b4af4nUb3NuFk7J8yJ,i-JpFzihihRcLyd2VqEssAGF,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Catarina Rönnung,AskerNorberg1996v1:333,https://data.riksdagen.se/dokument/G6098
+i-8kBfhXyjrBgUH1YAVjW1DD,i-QCsXsk2jVA4cSug2bz1tWU,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Birgitta Johansson,NorbergAsker1996v2:215,https://data.riksdagen.se/dokument/G3097
+i-8kBfhXyjrBgUH1YAVjW1DD,i-QCsXsk2jVA4cSug2bz1tWU,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Birgitta Johansson,NorbergAsker1996v2:215,https://data.riksdagen.se/dokument/G6098
+i-8kBfhXyjrBgUH1YAVjW1DD,i-Uz9mTjQTUPjWD7iHEQRTZN,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Birgitta Johansson,NorbergAsker1996v2:215,https://data.riksdagen.se/dokument/G3097
+i-998zuvZXsvbXuA7m2RRgZk,i-JpFzihihRcLyd2VqEssAGF,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Berit Oscarsson,NorbergAsker1996v2:313,https://data.riksdagen.se/dokument/G6098
+i-9ZfzFzDXHZKY5aBmYVFU3a,i-Aq9p6NWepsUH6zBUZvnASV,i-R5CtNoXJDbkr6utXtUU8GT,1979-10-09,Rune Rydén,AskerNorberg1996v1:481,https://data.riksdagen.se/dokument/G3097
+i-Ay6zrjzeNnZpMAPRBGZ8tC,i-Aq9p6NWepsUH6zBUZvnASV,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Gunnar Hökmark,AskerNorberg1996v1:158,https://data.riksdagen.se/dokument/G6098
+i-Ay6zrjzeNnZpMAPRBGZ8tC,i-HjaWxnUoeSJuD8mRt1tgZq,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Gunnar Hökmark,AskerNorberg1996v1:158,https://data.riksdagen.se/dokument/G6098
+i-BbWhKN8LYooYPeK77uLHBD,i-9o9DWwgkrWx48Ur42vZzYE,i-R5CtNoXJDbkr6utXtUU8GT,1979-10-09,Per Unckel,AskerNorberg1996v1:302,https://data.riksdagen.se/dokument/G3097
+i-D74cdq6EQpWG5dWigfnSSw,i-JwnXUyhBV4Gu1ijXpE7jcH,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Per Westerberg,AskerNorberg1996v1:264,https://data.riksdagen.se/dokument/G3097
+i-D74cdq6EQpWG5dWigfnSSw,i-QCsXsk2jVA4cSug2bz1tWU,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Per Westerberg,AskerNorberg1996v1:264,https://data.riksdagen.se/dokument/G3097
+i-D74cdq6EQpWG5dWigfnSSw,i-QCsXsk2jVA4cSug2bz1tWU,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Per Westerberg,AskerNorberg1996v1:264,https://data.riksdagen.se/dokument/G6098
+i-DMheKZZCYDtLzdvzFzc5vP,i-8VfPu3CK6jcVvkrLU19DWY,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Kenth Skårvik,NorbergAsker1996v2:145,https://data.riksdagen.se/dokument/G6098
+i-DMheKZZCYDtLzdvzFzc5vP,i-Aq9p6NWepsUH6zBUZvnASV,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Kenth Skårvik,NorbergAsker1996v2:145,https://data.riksdagen.se/dokument/G6098
+i-DZnrxW2kSEVtagNyHZpyyH,i-DtQppLb6kHuVMpyny7na7b,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Bengt Silfverstrand,AskerNorberg1996v1:513,https://data.riksdagen.se/dokument/G3097
+i-DZnrxW2kSEVtagNyHZpyyH,i-DtQppLb6kHuVMpyny7na7b,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Bengt Silfverstrand,AskerNorberg1996v1:513,https://data.riksdagen.se/dokument/G6098
+i-DZnrxW2kSEVtagNyHZpyyH,i-Uz9mTjQTUPjWD7iHEQRTZN,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Bengt Silfverstrand,AskerNorberg1996v1:513,https://data.riksdagen.se/dokument/G6098
+i-DZnrxW2kSEVtagNyHZpyyH,i-Uz9mTjQTUPjWD7iHEQRTZN,i-R5CtNoXJDbkr6utXtUU8GT,1979-10-09,Bengt Silfverstrand,AskerNorberg1996v1:513,https://data.riksdagen.se/dokument/G3097
+i-Ds7sSTFH4EAscvdepjuZf3,i-3rdmj6fAheVf83bvSTXSg3,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Lisbet Calner,NorbergAsker1996v2:129,https://data.riksdagen.se/dokument/G6098
+i-EMrT8Jq3dLhMVxxy5ibzUJ,i-DtQppLb6kHuVMpyny7na7b,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Maj Britt Theorin,AskerNorberg1996v1:110,https://data.riksdagen.se/dokument/G6098
+i-ENka9fRWC7HrGDQTU4F2ah,i-9o9DWwgkrWx48Ur42vZzYE,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Birger Hagård,AskerNorberg1996v1:283,https://data.riksdagen.se/dokument/G6098
+i-EeEQ2rKeN91p4z1e2rPUpR,i-Uz9mTjQTUPjWD7iHEQRTZN,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Inga-Britt Johansson,NorbergAsker1996v2:99,https://data.riksdagen.se/dokument/G6098
+i-EnC3VHufiqpKfgXVa9Vozo,i-EwnBgLiMakNVPaseHEsxvz,i-R5CtNoXJDbkr6utXtUU8GT,1979-10-09,Håkan Strömberg,NorbergAsker1996v2:287,https://data.riksdagen.se/dokument/G3097
+i-EnC3VHufiqpKfgXVa9Vozo,i-EwnBgLiMakNVPaseHEsxvz,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Håkan Strömberg,NorbergAsker1996v2:287,https://data.riksdagen.se/dokument/G6098
+i-EwQLj64QESe7nyTkQt6qeD,i-3rdmj6fAheVf83bvSTXSg3,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Lars Hedfors,AskerNorberg1996v1:350,https://data.riksdagen.se/dokument/G3097
+i-EwQLj64QESe7nyTkQt6qeD,i-3rdmj6fAheVf83bvSTXSg3,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Lars Hedfors,AskerNorberg1996v1:350,https://data.riksdagen.se/dokument/G6098
+i-EwQLj64QESe7nyTkQt6qeD,i-Uz9mTjQTUPjWD7iHEQRTZN,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Lars Hedfors,AskerNorberg1996v1:350,https://data.riksdagen.se/dokument/G3097
+i-F8Q1QN8EmRLzQz9iUe6zgL,i-HjaWxnUoeSJuD8mRt1tgZq,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Anders Nilsson,NorbergAsker1996v2:219,https://data.riksdagen.se/dokument/G6098
+i-F8Q1QN8EmRLzQz9iUe6zgL,i-JpFzihihRcLyd2VqEssAGF,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Anders Nilsson,NorbergAsker1996v2:219,https://data.riksdagen.se/dokument/G6098
+i-GTDxf4NudVQ4es4EhotQR1,i-51jmo4EPqDSPhCt2HsyqeC,i-R5CtNoXJDbkr6utXtUU8GT,1979-10-09,Sten Svensson,NorbergAsker1996v2:223,https://data.riksdagen.se/dokument/G3097
+i-GTDxf4NudVQ4es4EhotQR1,i-QCsXsk2jVA4cSug2bz1tWU,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Sten Svensson,NorbergAsker1996v2:223,https://data.riksdagen.se/dokument/G6098
+i-GTuuYHp9xWAMFgs56cbdRJ,i-DaqUKTc3mKCyqY6iZTWLeq,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Axel Andersson,NorbergAsker1996v2:360,https://data.riksdagen.se/dokument/G3097
+i-Gcjbk3nJyjWXPaa2dm3MFR,i-51jmo4EPqDSPhCt2HsyqeC,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Elver Jonsson,NorbergAsker1996v2:169,https://data.riksdagen.se/dokument/G6098
+i-Gcjbk3nJyjWXPaa2dm3MFR,i-8VfPu3CK6jcVvkrLU19DWY,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Elver Jonsson,NorbergAsker1996v2:169,https://data.riksdagen.se/dokument/G6098
+i-GoPG5SYP7B72kfnF4EmN5b,i-DaqUKTc3mKCyqY6iZTWLeq,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Lennart Brunander,NorbergAsker1996v2:185,https://data.riksdagen.se/dokument/G6098
+i-GoPG5SYP7B72kfnF4EmN5b,i-EwnBgLiMakNVPaseHEsxvz,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Lennart Brunander,NorbergAsker1996v2:185,https://data.riksdagen.se/dokument/G3097
+i-GoPG5SYP7B72kfnF4EmN5b,i-EwnBgLiMakNVPaseHEsxvz,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Lennart Brunander,NorbergAsker1996v2:185,https://data.riksdagen.se/dokument/G6098
+i-GyYMjkDFkNwtQ7GJKMBnVE,i-3rdmj6fAheVf83bvSTXSg3,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Per-Ola Eriksson,NorbergAsker1996v2:476,https://data.riksdagen.se/dokument/G6098
+i-GyYMjkDFkNwtQ7GJKMBnVE,i-QCsXsk2jVA4cSug2bz1tWU,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Per-Ola Eriksson,NorbergAsker1996v2:476,https://data.riksdagen.se/dokument/G6098
+i-HpykFSDEKjFd3AQrjBW2xc,i-51jmo4EPqDSPhCt2HsyqeC,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Sonja Rembo,NorbergAsker1996v2:109,https://data.riksdagen.se/dokument/G3097
+i-HpykFSDEKjFd3AQrjBW2xc,i-51jmo4EPqDSPhCt2HsyqeC,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Sonja Rembo,NorbergAsker1996v2:109,https://data.riksdagen.se/dokument/G6098
+i-HpykFSDEKjFd3AQrjBW2xc,i-VaESSVvWwTht6b4RXARRd9,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Sonja Rembo,NorbergAsker1996v2:109,https://data.riksdagen.se/dokument/G3097
+i-HpykFSDEKjFd3AQrjBW2xc,i-VaESSVvWwTht6b4RXARRd9,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Sonja Rembo,NorbergAsker1996v2:109,https://data.riksdagen.se/dokument/G6098
+i-KFLLBh5CxVpZkUZaHy3pAz,i-JwnXUyhBV4Gu1ijXpE7jcH,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Margit Gennser,AskerNorberg1996v1:464,https://data.riksdagen.se/dokument/G6098
+i-KJyvTwrgDxi4yMYySF1bec,i-8VfPu3CK6jcVvkrLU19DWY,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Birthe Sörestedt,AskerNorberg1996v1:485,https://data.riksdagen.se/dokument/G6098
+i-L9ZkLhYiYiW2jxjciAaRcV,i-3rdmj6fAheVf83bvSTXSg3,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Per Stenmarck,AskerNorberg1996v1:513,https://data.riksdagen.se/dokument/G6098
+i-LpTxkBd4YXu6ChW6t8S9rX,i-51jmo4EPqDSPhCt2HsyqeC,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Christer Skoog,AskerNorberg1996v1:413,https://data.riksdagen.se/dokument/G6098
+i-McV8uzEvZdxJephaZbqN9X,i-51jmo4EPqDSPhCt2HsyqeC,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Anders G. Högmark,AskerNorberg1996v1:351,https://data.riksdagen.se/dokument/G6098
+i-NLFRuQv3eVwwaX42iu19Aj,i-51jmo4EPqDSPhCt2HsyqeC,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Sten Östlund,NorbergAsker1996v2:116,https://data.riksdagen.se/dokument/G6098
+i-Pe1ftVDt68xexZMLUFEKsL,i-DtQppLb6kHuVMpyny7na7b,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Ulf Adelsohn,AskerNorberg1996v1:51,https://data.riksdagen.se/dokument/G6098
+i-PjjxQYR5UbxSEEqwa2s5mr,i-EwnBgLiMakNVPaseHEsxvz,i-R5CtNoXJDbkr6utXtUU8GT,1979-10-09,Arne Andersson,NorbergAsker1996v2:159,https://data.riksdagen.se/dokument/G3097
+i-PjjxQYR5UbxSEEqwa2s5mr,i-EwnBgLiMakNVPaseHEsxvz,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Arne Andersson,NorbergAsker1996v2:159,https://data.riksdagen.se/dokument/G6098
+i-QKH1DSWytvVGtUZkzdboRg,i-JwnXUyhBV4Gu1ijXpE7jcH,i-R5CtNoXJDbkr6utXtUU8GT,1979-10-09,Lars Tobisson,AskerNorberg1996v1:190,https://data.riksdagen.se/dokument/G3097
+i-QKH1DSWytvVGtUZkzdboRg,i-JwnXUyhBV4Gu1ijXpE7jcH,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Lars Tobisson,AskerNorberg1996v1:190,https://data.riksdagen.se/dokument/G6098
+i-R3nsRJhzB7y5cdtqNqb47Q,i-DaqUKTc3mKCyqY6iZTWLeq,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Nils Torgny Svensson,AskerNorberg1996v1:485,https://data.riksdagen.se/dokument/G6098
+i-R3nsRJhzB7y5cdtqNqb47Q,i-DtQppLb6kHuVMpyny7na7b,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Nils Torgny Svensson,AskerNorberg1996v1:485,https://data.riksdagen.se/dokument/G6098
+i-R3w2cm3MQ27goG533zxfaJ,i-DtQppLb6kHuVMpyny7na7b,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Lars Hjertén,NorbergAsker1996v2:213,https://data.riksdagen.se/dokument/G6098
+i-R3w2cm3MQ27goG533zxfaJ,i-JpFzihihRcLyd2VqEssAGF,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Lars Hjertén,NorbergAsker1996v2:213,https://data.riksdagen.se/dokument/G6098
+i-TRhFqW81mc6ziiCGTSe6zp,i-DtQppLb6kHuVMpyny7na7b,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Margaretha af Ugglas,AskerNorberg1996v1:112,https://data.riksdagen.se/dokument/G6098
+i-TUvkLNfgGDFH5c5z5RL7Kw,i-8VfPu3CK6jcVvkrLU19DWY,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Christer Eirefelt,NorbergAsker1996v2:53,https://data.riksdagen.se/dokument/G3097
+i-TUvkLNfgGDFH5c5z5RL7Kw,i-QCsXsk2jVA4cSug2bz1tWU,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Christer Eirefelt,NorbergAsker1996v2:53,https://data.riksdagen.se/dokument/G3097
+i-TUvkLNfgGDFH5c5z5RL7Kw,i-QCsXsk2jVA4cSug2bz1tWU,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Christer Eirefelt,NorbergAsker1996v2:54,https://data.riksdagen.se/dokument/G6098
+i-TVpY9zEquJ2jKT7pqxS85w,i-8VfPu3CK6jcVvkrLU19DWY,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Karin Israelsson,NorbergAsker1996v2:453,https://data.riksdagen.se/dokument/G6098
+i-TVpY9zEquJ2jKT7pqxS85w,i-JpFzihihRcLyd2VqEssAGF,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Karin Israelsson,NorbergAsker1996v2:453,https://data.riksdagen.se/dokument/G3097
+i-TVpY9zEquJ2jKT7pqxS85w,i-VaESSVvWwTht6b4RXARRd9,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Karin Israelsson,NorbergAsker1996v2:453,https://data.riksdagen.se/dokument/G6098
+i-TZikyr5QETx1Srqmhk827L,i-8VfPu3CK6jcVvkrLU19DWY,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Göte Jonsson,AskerNorberg1996v1:325,https://data.riksdagen.se/dokument/G6098
+i-UVAgeLYUkfmr8A9VVChgiV,i-9o9DWwgkrWx48Ur42vZzYE,i-R5CtNoXJDbkr6utXtUU8GT,1979-10-09,Kurt Ove Johansson,AskerNorberg1996v1:468,https://data.riksdagen.se/dokument/G3097
+i-UVAgeLYUkfmr8A9VVChgiV,i-9o9DWwgkrWx48Ur42vZzYE,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Kurt Ove Johansson,AskerNorberg1996v1:468,https://data.riksdagen.se/dokument/G6098
+i-UVAgeLYUkfmr8A9VVChgiV,i-DaqUKTc3mKCyqY6iZTWLeq,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Kurt Ove Johansson,AskerNorberg1996v1:468,https://data.riksdagen.se/dokument/G6098
+i-UxF6YPMa1QYLSYfvvpZpWu,i-DaqUKTc3mKCyqY6iZTWLeq,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Iréne Vestlund,NorbergAsker1996v2:349,https://data.riksdagen.se/dokument/G6098
+i-V193Sbzem4fs1MBp32cuww,i-DaqUKTc3mKCyqY6iZTWLeq,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Göthe Knutson,NorbergAsker1996v2:248,https://data.riksdagen.se/dokument/G6098
+i-VvqVwyrQgUiYjtEt3CpQcM,i-VaESSVvWwTht6b4RXARRd9,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Knut Billing,AskerNorberg1996v1:139,https://data.riksdagen.se/dokument/G3097
+i-WMA5CvSwpnzJGeJntPaK4Q,i-DaqUKTc3mKCyqY6iZTWLeq,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Inge Carlsson,AskerNorberg1996v1:279,https://data.riksdagen.se/dokument/G6098
+i-WxNtezayBbnNa9487orGN4,i-Aq9p6NWepsUH6zBUZvnASV,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Ingvar Johnsson,NorbergAsker1996v2:169,https://data.riksdagen.se/dokument/G6098
+i-XReDscGERZf5yzSxFeceD3,i-9o9DWwgkrWx48Ur42vZzYE,i-R5CtNoXJDbkr6utXtUU8GT,1982-10-12,Elisabeth Fleetwood,AskerNorberg1996v1:72,https://data.riksdagen.se/dokument/G6098
+i-XReDscGERZf5yzSxFeceD3,i-DtQppLb6kHuVMpyny7na7b,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Elisabeth Fleetwood,AskerNorberg1996v1:72,https://data.riksdagen.se/dokument/G3097
+i-XReDscGERZf5yzSxFeceD3,i-JpFzihihRcLyd2VqEssAGF,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Elisabeth Fleetwood,AskerNorberg1996v1:72,https://data.riksdagen.se/dokument/G6098
+i-XazZeCYyyq3u8LSAmNahPt,i-6qRMZq1CACRDE4Hr5KDQv1,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Elving Andersson,NorbergAsker1996v2:127,https://data.riksdagen.se/dokument/G6098
+i-YF5JHvUxbZuJPxR6pCDeHg,i-Uz9mTjQTUPjWD7iHEQRTZN,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Lennart Nilsson,NorbergAsker1996v2:140,https://data.riksdagen.se/dokument/G3097
+i-YF5JHvUxbZuJPxR6pCDeHg,i-Uz9mTjQTUPjWD7iHEQRTZN,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Lennart Nilsson,NorbergAsker1996v2:140,https://data.riksdagen.se/dokument/G6098
+i-imLyujzk1umFZiqwdNY9q,i-JwnXUyhBV4Gu1ijXpE7jcH,i-3avWs2TJRypNPamwnEewtn,1979-10-09,Per Olof Håkansson,AskerNorberg1996v1:503,https://data.riksdagen.se/dokument/G3097
+i-imLyujzk1umFZiqwdNY9q,i-JwnXUyhBV4Gu1ijXpE7jcH,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Per Olof Håkansson,AskerNorberg1996v1:503,https://data.riksdagen.se/dokument/G6098
+i-yBn9sks2oSd1vBumfgwNQ,i-3rdmj6fAheVf83bvSTXSg3,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Bo Nilsson,AskerNorberg1996v1:473,https://data.riksdagen.se/dokument/G6098
+i-yBn9sks2oSd1vBumfgwNQ,i-51jmo4EPqDSPhCt2HsyqeC,i-3avWs2TJRypNPamwnEewtn,1982-10-12,Bo Nilsson,AskerNorberg1996v1:473,https://data.riksdagen.se/dokument/G6098
