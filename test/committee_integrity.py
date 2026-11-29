@@ -69,7 +69,7 @@ class CommitteeIntegrity(unittest.TestCase):
             "test/data/known-committee-membership-starts.csv", infer_schema=False
         )
         memberships = pl.read_csv(DATA_DIR / "committee_membership.csv", infer_schema=False)
-        keys = ["person_id", "committee_id", "committee_role_id", "start"]
+        keys = ["person_id", "committee_id", "committee_role_code", "start"]
         missing = references.join(memberships.select(keys), on=keys, how="anti").sort(keys)
         for row in missing.iter_rows(named=True):
             LOGGER.error("Missing manually verified committee appointment start: %s", row)
@@ -95,7 +95,7 @@ class CommitteeIntegrity(unittest.TestCase):
             "test/data/known-committee-membership-ends.csv", infer_schema=False
         )
         memberships = pl.read_csv(DATA_DIR / "committee_membership.csv", infer_schema=False)
-        keys = ["person_id", "committee_id", "committee_role_id", "start", "end"]
+        keys = ["person_id", "committee_id", "committee_role_code", "start", "end"]
         missing = references.join(memberships.select(keys), on=keys, how="anti").sort(keys)
         for row in missing.iter_rows(named=True):
             LOGGER.error("Missing manually reconciled committee membership end: %s", row)

@@ -166,13 +166,10 @@
       "tableSchema": {
         "columns": [
           {
-            "name": "committee_role_id",
-            "titles": "committee_role_id",
-            "dc:description": "Stable identifier for a committee role.",
-            "datatype": {
-              "base": "string",
-              "format": "^i-[A-Za-z0-9]+$"
-            },
+            "name": "committee_role_code",
+            "titles": "committee_role_code",
+            "dc:description": "Riksdagen role code used as the committee-role key.",
+            "datatype": "string",
             "required": true
           },
           {
@@ -191,17 +188,10 @@
               "format": "^(chair|vice_chair|ordinary_member|substitute|replacement|other)$"
             },
             "required": true
-          },
-          {
-            "name": "role_code",
-            "titles": "role_code",
-            "dc:description": "Riksdagen's official role code.",
-            "datatype": "string",
-            "required": true
           }
         ],
         "primaryKey": [
-          "committee_role_id"
+          "committee_role_code"
         ]
       }
     },
@@ -247,20 +237,17 @@
             }
           },
           {
-            "name": "committee_role_id",
-            "titles": "committee_role_id",
-            "dc:description": "Stable identifier for a committee role.",
-            "datatype": {
-              "base": "string",
-              "format": "^i-[A-Za-z0-9]+$"
-            },
+            "name": "committee_role_code",
+            "titles": "committee_role_code",
+            "dc:description": "Riksdagen role code referencing committee_role.csv.",
+            "datatype": "string",
             "required": true
           }
         ],
         "primaryKey": [
           "person_id",
           "committee_id",
-          "committee_role_id",
+          "committee_role_code",
           "start"
         ],
         "foreignKeys": [
@@ -279,10 +266,10 @@
             }
           },
           {
-            "columnReference": "committee_role_id",
+            "columnReference": "committee_role_code",
             "reference": {
               "resource": "committee_role.csv",
-              "columnReference": "committee_role_id"
+              "columnReference": "committee_role_code"
             }
           }
         ]

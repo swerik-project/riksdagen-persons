@@ -20,7 +20,6 @@ The `data/` directory contains a number of csv files in Normal form where the `p
 
 ### Committee metadata
 
-Committee and role identifiers follow the SWERIK pattern `^i-[A-Za-z0-9]+$`.
 Dates retain their supplied year, month or day precision. Blank dates mean
 unknown or not supplied; a blank end does not establish an ongoing period.
 
@@ -33,8 +32,8 @@ category retains committee bodies whose classification has not been refined.
 | --- | --- |
 | `data/committee.csv` | `committee_id`, `committee`, `committee_type`, `start`, `end` |
 | `data/committee_abbreviation.csv` | `committee_id`, `abbreviation`, `start`, `end`, `primary_abbreviation` |
-| `data/committee_role.csv` | `committee_role_id`, `role`, `role_class`, `role_code` |
-| `data/committee_membership.csv` | `person_id`, `committee_id`, `start`, `end`, `committee_role_id` |
+| `data/committee_role.csv` | `committee_role_code`, `role`, `role_class` |
+| `data/committee_membership.csv` | `person_id`, `committee_id`, `start`, `end`, `committee_role_code` |
 | `data/committee_external_identifiers.csv` | `committee_id`, `authority`, `identifier` |
 
 Committee `start` and `end` describe establishment and dissolution. An abbreviation
