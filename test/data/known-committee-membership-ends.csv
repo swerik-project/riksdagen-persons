@@ -1,0 +1,10 @@
+person_id,committee_id,committee_role_code,start,end,name,book_reference,withdrawal_source_url
+i-MAohbgjULBda4ky5ZTSzv1,i-Aq9p6NWepsUH6zBUZvnASV,L,1994-10-11,1996-04-17,Berit Löfstedt,AskerNorberg1996v1:292,https://data.riksdagen.se/dokument/GJ0982
+i-5XfRsyaqsbNGGG3spKFVTH,i-EwnBgLiMakNVPaseHEsxvz,S,2003-01-22,2003-05-31,Gunnar Goude,,https://data.riksdagen.se/dokument/GQ09113
+i-8AtQfc4p9Hm5yajEXEHtE5,i-8VfPu3CK6jcVvkrLU19DWY,S,2002-10-10,2002-12-14,Thomas Strand,,https://data.riksdagen.se/dokument/GQ095
+i-A8LZLugDPnnssXjw7UbMVN,i-JpFzihihRcLyd2VqEssAGF,S,2003-01-24,2003-03-28,Lena Ödeen,,https://data.riksdagen.se/dokument/GQ0946
+i-A8LZLugDPnnssXjw7UbMVN,i-QCsXsk2jVA4cSug2bz1tWU,S,2003-01-24,2003-03-28,Lena Ödeen,,https://data.riksdagen.se/dokument/GQ0946
+i-D6WhYz3CQwyb2zimKjUUEk,i-DaqUKTc3mKCyqY6iZTWLeq,S,2003-01-24,2003-02-28,Mariam Osman Sherifay,,https://data.riksdagen.se/dokument/GQ0946
+i-WvrkgGMVWbiVxVoPqgJuEF,i-JwnXUyhBV4Gu1ijXpE7jcH,L,2002-10-08,2003-02-05,Johan Lönnroth,,https://data.riksdagen.se/dokument/GQ0953
+i-EeEQ2rKeN91p4z1e2rPUpR,i-QCsXsk2jVA4cSug2bz1tWU,S,1982-10-12,1983-03-04,Inga-Britt Johansson,NorbergAsker1996v2:99,https://data.riksdagen.se/dokument/G60990
+i-EwQLj64QESe7nyTkQt6qeD,i-Uz9mTjQTUPjWD7iHEQRTZN,S,1982-10-12,1983-10-05,Lars Hedfors,AskerNorberg1996v1:350,https://data.riksdagen.se/dokument/G7093

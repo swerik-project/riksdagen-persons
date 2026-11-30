@@ -14,6 +14,10 @@ class MandateDateIntegrityTest(unittest.TestCase):
 
         Data: compares ``test/data/mandate-dates.csv`` with
         ``data/member_of_parliament.csv``.
+
+        References: Ingrid Diesen's 1979-10-12 start date is documented in
+        AskerNorberg1996v1, p. 65 (PDF page 63), linked through
+        ``data/references_map.csv``.
         """
         manually_checked_dates = pl.read_csv("test/data/mandate-dates.csv")
         recorded_mandates = pl.read_csv("data/member_of_parliament.csv")
