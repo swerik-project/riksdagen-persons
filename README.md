@@ -53,6 +53,18 @@ The [CSVW metadata](data/csvw-metadata.json) defines keys, required fields and r
 - chamber
 - chair_nr
 
+### Chamber Seating Data
+
+- `data/chamber_layouts.csv`: chamber-use periods and buildings.
+- `data/chair_seating_plans.csv`: dated, source-specific observations.
+- `data/chair_groups.csv`: sections, arcs, banks, rows and their hierarchy.
+- `data/chair_seat_positions.csv`: plan-local positions, orientation, dimensions and local row/column.
+- `data/chair_seat_numbering.csv`: source labels, drawing states and links to existing numbered MP chairs.
+
+Schematic coordinates are not measured distances. Position IDs do not assert
+physical continuity across years, and unnumbered or hidden slots do not assert
+vacancy. The former `chair_neighbours.csv` is no longer part of the data model.
+
 ### `data/constituency.csv`
 
 - constituency_id
