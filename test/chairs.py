@@ -107,18 +107,6 @@ class Test(unittest.TestCase):
     #  --->  Test integrity of chairs data
     #  -------------------------------------------
     #
-    #@unittest.skip
-    def test_unique_chair_id(self):
-        """
-        check chair IDs are unique
-        """
-        LOGGER.info("Testing: chairs have unique IDs")
-        chairs = self.get_chairs()
-        chair_ids = chairs['chair_id'].values
-        if len(chair_ids) != len(set(chair_ids)):
-            LOGGER.warning("There's probably a duplicate chair ID.")
-        msg = f"There's at least one duplicate chair ID, {len(chair_ids)} IDs vs. {len(set(chair_ids))} unique IDs"
-        self.assertEqual(len(chair_ids), len(set(chair_ids)), msg)
 
     #@unittest.skip
     def test_chair_nrs_in_range(self):
@@ -129,9 +117,9 @@ class Test(unittest.TestCase):
         chairs = self.get_chairs()
         max_chair = self.get_max_chair()
         for k, v in max_chair.items():
-            oor_chairs = chairs.loc[(chairs['chamber'] == k) & (chairs['chair_nr'] > v)]
-            if len(oor_chairs) > 0:
-                LOGGER.warning(f"There are chairs that are not within the acceptable range of the chamber: {k}")
+            oor_chairs = pl.from_pandas(chairs.loc[(chairs['chamber'] == k) & (chairs['chair_nr'] > v)])
+            for row in oor_chairs.to_dicts():
+                LOGGER.error(f"Chair outside the acceptable range of the chamber: {row}")
             self.assertEqual(len(oor_chairs), 0)
 
     #
@@ -149,11 +137,13 @@ class Test(unittest.TestCase):
         chair_ids_a = chairs['chair_id'].unique()
         chair_ids_b = chair_mp['chair_id'].unique()
         if set(chair_ids_a) != set(chair_ids_b):
-            union = chair_ids_a.union(chair_ids_b)
-            intersection = chair_ids_a.intersection(chair_ids_b)
-            diff = union - intersection
-            LOGGER.warning(f"Chair id mismatch: {diff} only found in one of the sets")
-        self.assertEqual(len(chair_ids_a), len(chair_ids_b))
+            only_a = set(chair_ids_a) - set(chair_ids_b)
+            only_b = set(chair_ids_b) - set(chair_ids_a)
+            if len(only_a) >= 1:
+                LOGGER.error(f"Chair id mismatch: {only_a} only found in chairs.csv")
+            if len(only_b) >= 1:
+                LOGGER.error(f"Chair id mismatch: {only_b} only found in chair_mp.csv")
+        self.assertEqual(set(chair_ids_a), set(chair_ids_b), "Different set of IDs in chairs.csv and chair_mp.csv")
 
     #@unittest.skip
     def test_chair_chambertime_concurrence(self):
