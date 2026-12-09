@@ -1,0 +1,10 @@
+committee_role_code,role,role_class
+1V,Förste vice ordförande,vice_chair
+2V,Andre vice ordförande,vice_chair
+3V,Tredje vice ordförande,vice_chair
+Deputerad,Deputerad,ordinary_member
+L,Ledamot,ordinary_member
+O,Ordförande,chair
+S,Suppleant,substitute
+V,Vice ordförande,vice_chair
+XS,Extra suppleant,substitute
