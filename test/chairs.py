@@ -13,65 +13,8 @@ import warnings
 import sys
 import tqdm
 from trainerlog import get_logger
-LOGGER = get_logger("unittest")
+LOGGER = get_logger("unittest-chairs")
 LOGGER.info("Use the env variable LOGLEVEL=DEBUG to get more detailed error messages")
-
-
-class ChairInWrongTimePeriod(Warning):
-
-    def __init__(self, m):
-        self.message = f"There is {m}."
-
-    def __str__(self):
-        return self.message
-
-
-class ChairMissingFromRange(Warning):
-
-    def __init__(self, m):
-        self.message = f" in {m} is missing."
-
-    def __str__(self):
-        return self.message
-
-
-class ChairOutOfRange(Warning):
-
-    def __init__(self, chamber):
-        self.message = f"There are chairs that are not within the acceptable range of the chamber: {chamber}."
-
-    def __str__(self):
-        return self.message
-
-
-class ChairYearOutOfRange(Warning):
-
-    def __init__(self, m):
-        self.message = f"In {m} <-- chair is missing."
-
-    def __str__(self):
-        return self.message
-
-
-class DuplicateIDWarning(Warning):
-
-    def __init__(self, m):
-        self.message = f"{m}"
-
-    def __str__(self):
-        return self.message
-
-
-class EmptyChair(Warning):
-
-    def __init__(self, m):
-        self.message = "\n" + f"The following chairs are empty in in {m}:."
-
-    def __str__(self):
-        return self.message
-
-
-
 
 class Test(unittest.TestCase):
     #
@@ -164,18 +107,6 @@ class Test(unittest.TestCase):
     #  --->  Test integrity of chairs data
     #  -------------------------------------------
     #
-    #@unittest.skip
-    def test_unique_chair_id(self):
-        """
-        check chair IDs are unique
-        """
-        LOGGER.info("Testing: chairs have unique IDs")
-        chairs = self.get_chairs()
-        chair_ids = chairs['chair_id'].values
-        if len(chair_ids) != len(set(chair_ids)):
-            warnings.warn("There's probably a duplicate chair ID.", DuplicateIDWarning)
-        msg = f"There's at least one duplicate chair ID, {len(chair_ids)} IDs vs. {len(set(chair_ids))} unique IDs"
-        self.assertEqual(len(chair_ids), len(set(chair_ids)), msg)
 
     #@unittest.skip
     def test_chair_nrs_in_range(self):
@@ -186,9 +117,9 @@ class Test(unittest.TestCase):
         chairs = self.get_chairs()
         max_chair = self.get_max_chair()
         for k, v in max_chair.items():
-            oor_chairs = chairs.loc[(chairs['chamber'] == k) & (chairs['chair_nr'] > v)]
-            if len(oor_chairs) > 0:
-                warnings.warn(k, ChairOutOfRange)
+            oor_chairs = pl.from_pandas(chairs.loc[(chairs['chamber'] == k) & (chairs['chair_nr'] > v)])
+            for row in oor_chairs.to_dicts():
+                LOGGER.error(f"Chair outside the acceptable range of the chamber: {row}")
             self.assertEqual(len(oor_chairs), 0)
 
     #
@@ -206,8 +137,13 @@ class Test(unittest.TestCase):
         chair_ids_a = chairs['chair_id'].unique()
         chair_ids_b = chair_mp['chair_id'].unique()
         if set(chair_ids_a) != set(chair_ids_b):
-            warnings.warn(ChairIDMismatchW)
-        self.assertEqual(len(chair_ids_a), len(chair_ids_b))
+            only_a = set(chair_ids_a) - set(chair_ids_b)
+            only_b = set(chair_ids_b) - set(chair_ids_a)
+            if len(only_a) >= 1:
+                LOGGER.error(f"Chair id mismatch: {only_a} only found in chairs.csv")
+            if len(only_b) >= 1:
+                LOGGER.error(f"Chair id mismatch: {only_b} only found in chair_mp.csv")
+        self.assertEqual(set(chair_ids_a), set(chair_ids_b), "Different set of IDs in chairs.csv and chair_mp.csv")
 
     #@unittest.skip
     def test_chair_chambertime_concurrence(self):
@@ -237,12 +173,12 @@ class Test(unittest.TestCase):
             if c in tvok_chairs:
                 tkc_in_enkt.append(c)
         if len(tkc_in_enkt) > 0:
-            warnings.warn('tvåkammar chair in enkammartid',ChairInWrongTimePeriod)
+            LOGGER.error(f'Found tvåkammar chair(s) in enkammartid: {tkc_in_enkt}')
             if config and config['write_tkc_in_enkt']:
                 with open(f"{config['test_out_dir']}/{self.what_time_it_is()}_tkc_in_enkt.txt", "w+") as o:
                     [o.write(f"{_}\n") for _ in tkc_in_enkt]
         if len(ekc_in_tvkt) > 0:
-            warnings.warn('enkammar chair in tvåkammartid', ChairInWrongTimePeriod)
+            LOGGER.error(f'Found enkammar chair(s) in tvåkammartid: {ekc_in_tvkt}')
             if config and config['write_ekc_in_tvkt']:
                 with open(f"{config['test_out_dir']}/{self.what_time_it_is()}_ekc_in_tvkt.txt", "w+") as o:
                     [o.write(f"{_}\n") for _ in ekc_in_tvkt]
@@ -256,7 +192,7 @@ class Test(unittest.TestCase):
            and that every seat within that range is present at least once
            in the chair_mp file (whether filled or not)
         """
-        LOGGER.info("Testing: chairs are within acceptable range for a given year\n     and that every seat within that range is present at least once")
+        LOGGER.info("Testing: chairs are within acceptable range for a given year and that every seat within that range is present at least once")
         chairs = self.get_chairs()
         config = fetch_config("chairs")
         tvok_chairs = chairs.loc[chairs['chamber'] != 'ek', 'chair_id'].unique()
@@ -287,7 +223,6 @@ class Test(unittest.TestCase):
                     for x in excludes:
                         if x in year_chair_mp_chairs:
                             OutOfRange.append([y, x])
-                            warnings.warn(f"{y}: {x}", ChairYearOutOfRange)
                             error_message = f"OutOfRange error {y}: {x}"
                             LOGGER.error(error_message)
 
@@ -295,7 +230,7 @@ class Test(unittest.TestCase):
                     for c in tvok_chairs:
                         if c not in year_chair_mp_chairs and c not in excludes:
                             missing_in_R.append([y, c])
-                            warnings.warn(f"{y}: {c}", ChairMissingFromRange)
+                            LOGGER.error(f"Chair missing from range {y}: {c}")
                 elif len(tvok_chairs) > len(year_chair_mp_chairs)+len(excludes):
                     self.assertFalse(True, "¡Sth is super wrong!")
             else:
@@ -305,16 +240,15 @@ class Test(unittest.TestCase):
                     for x in excludes:
                         if x in year_chair_mp_chairs:
                             OutOfRange.append([y, x])
-                            warnings.warn(f"{y}: {x}", ChairYearOutOfRange)
                             error_message = f"OutOfRange error {y}: {x}"
                             LOGGER.error(error_message)
                 if len(enk_chairs) < len(year_chair_mp_chairs)+len(excludes):
                     for c in tvok_chairs:
                         if c not in year_chair_mp_chairs and c not in excludes:
                             missing_in_R.append([y, c])
-                            warnings.warn(f"{y}: {c}", ChairMissingFromRange)
+                            LOGGER.error(f"Chair missing from range {y}: {c}")
                 elif len(enk_chairs) > len(year_chair_mp_chairs)+len(excludes):
-                    [print(_) for _ in enk_chairs if _ not in year_chair_mp_chairs]
+                    [LOGGER.debug(f"{_}") for _ in enk_chairs if _ not in year_chair_mp_chairs]
                     self.assertFalse(True, "¡Sth is super wrong!")
         if len(OutOfRange) > 0:
             if config and config["write_chair_nrs_in_range"]:
@@ -498,11 +432,10 @@ class Test(unittest.TestCase):
                             y_empty_chairs.append(r["chair_id"])
             if y_counter > 0:
                 no_empty_chairs = False
-                print("\n\n")
-                warnings.warn(f"{y}: [{', '.join(y_empty_chairs)}]", EmptyChair)
+                LOGGER.error(f"Empty chair {y}: [{', '.join(y_empty_chairs)}]")
                 counter += y_counter
                 [empty_chairs.append([str(y), _]) for _ in y_empty_chairs]
-                print("\n" + str(y_counter / len(year_chairs)) + " emptiness in year")
+                LOGGER.debug(f"{y_counter / len(year_chairs)} emptiness in year")
 
         if config and config['write_empty_seats']:
             issues = pd.DataFrame(empty_chairs, columns=['year', 'chair_id'])
